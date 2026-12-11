@@ -77,6 +77,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Dual-write-automations](https://github.com/microsoft/Dual-write-automations) - Dual-Write automation for deployment and initial setup
 * [D365FOSecurityConverter](https://github.com/ameyer505/D365FOSecurityConverter) - Converts D365FO user interface security XML to AOT XMLs
 * [Dynamics 365 Finance & Operations MCP Server](https://github.com/mafzaal/d365fo-client) - A comprehensive Python client library and MCP server for Microsoft Dynamics 365 Finance & Operations (D365 F&O) that provides easy access to OData endpoints, metadata operations, label management, and AI assistant integration.
+* [PerfXit D365 performance checks](https://github.com/PerfXit/perfxit-d365-performance-checks) - Read-only SQL and KQL diagnostic scripts for D365 F&O and AX 2012 performance (blocking, Query Store regressions, batch, indexes and statistics, inventory close, slow forms, OData throttling), with example output and notes on what to look for.
 
 
 ## Resources

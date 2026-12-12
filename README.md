@@ -20,7 +20,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Official Microsoft's stuff*
 
-* [Dynamics365-FinOps-DevOps](https://github.com/microsoft/Dynamics365-Xpp-Samples-Tools) - Contains scripts, samples and guidance on setting up a DevOps pipeline for D365FO.
+* [Dynamics365-FinOps-DevOps](https://github.com/microsoft/Dynamics365-Xpp-Samples-Tools/tree/master/CI-CD/Pipeline-Samples) - Contains scripts, samples and guidance on setting up a DevOps pipeline for D365FO.
 * [Recurring-Integrations-Scheduler](https://github.com/Microsoft/Recurring-Integrations-Scheduler) - File-based integration solution for D365FO.
 * [Dynamics-AX-Integration](https://github.com/Microsoft/Dynamics-AX-Integration) - Dynamics AX Integration samples and demos.
 * [Microsoft Dynamics 365 FastTrack TechTalks](https://community.dynamics.com/365/dynamics-365-fasttrack/b/techtalks)
@@ -60,7 +60,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [d365fo.tools](https://github.com/d365collaborative/d365fo.tools) - PowerShell module to handle the different management tasks.
 * [d365fo.integrations](https://github.com/d365collaborative/d365fo.integrations) - Powershell functions for integration with D365FO.
 * [DynamicsAxTools](https://github.com/bferreti/DynamicsAxTools) - Scripts set to monitor and generate AX performance reports. 
-* [Dynamics365-Xpp-Samples-Tools](https://github.com/bferreti/DynamicsAxTools) - Contains samples of code, scripts and tools related to X++ or X++ tools.
+* [Dynamics365-Xpp-Samples-Tools](https://github.com/microsoft/Dynamics365-Xpp-Samples-Tools) - Contains samples of code, scripts and tools related to X++ or X++ tools.
 * [TRUD Scripts](https://github.com/TrudAX/TRUDScripts/tree/master/D365FO) - Scripts to manage D365FO development process.
 
 
@@ -84,7 +84,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 *Resources with good learning material*
 
 * [Microsoft learn](https://docs.microsoft.com/en-us/learn/browse/?expanded=dynamics-365&products=dynamics-finance-operations%2Cdynamics-scm&roles=developer) - Official free Microsoft Dynamics 365FO trainings.
-* [Dynamics 365 Success by Design Implementation Guide](https://www.d365implementationguide.com/books/asvr/#p=1) - Dynamics 365 Implementation Guide interactive book.
+* [Dynamics 365 Success by Design Implementation Guide](https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/overview) - Dynamics 365 Implementation Guide on Microsoft Learn.
 * [ExamTopics - Expert Verified, Online, Free certification questions](https://www.examtopics.com/exams/microsoft/mb-300/) - a lot of free certification questions to prepare for D365FO related certifications(but may be blocked from the US or other locations).
 * [Microsoft Dynamics 365 FastTrack TechTalks](https://community.dynamics.com/365/dynamics-365-fasttrack/b/techtalks) - FastTrack TechTalks provide technical and functional best practices and guidance for Dynamics 365 deployments.
 * [Dynamics 365 FastTrack Architecture Insights](https://docs.microsoft.com/en-us/shows/dynamics-365-fasttrack-architecture-insights/) - Recommended implementation practices across Customer Engagement and Finance & Operations apps. The content is created and shared by the solution architects from the Dynamics 365 engineering team.
@@ -114,7 +114,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 * [Awesome .NET](https://github.com/quozd/awesome-dotnet)
 * [Awesome .NET Core](https://github.com/thangchung/awesome-dotnet-core)
-* [Awesome Windows](https://github.com/Awesome-Windows/Awesome)
+* [Awesome Windows](https://github.com/0PandaDEV/awesome-windows)
 * [Awesome Visual Studio Code](https://github.com/viatsko/awesome-vscode#readme)
 * [Awesome free programming books](https://github.com/EbookFoundation/free-programming-books#readme)
 
